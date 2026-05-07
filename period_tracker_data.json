@@ -1,0 +1,88 @@
+{
+    "yaelzki": {
+        "username": "yaelzki",
+        "cycles": [],
+        "symptoms": [],
+        "avg": 28
+    },
+    "sino nagbato nan": {
+        "username": "sino nagbato nan",
+        "cycles": [
+            "2026-04-06"
+        ],
+        "symptoms": [],
+        "avg": 28
+    },
+    "Yasmeen": {
+        "username": "Yasmeen",
+        "cycles": [],
+        "symptoms": [],
+        "avg": 28
+    },
+    "Baby": {
+        "username": "Baby",
+        "cycles": [
+            "2026-04-06"
+        ],
+        "symptoms": [
+            {
+                "date": "2025-04-06",
+                "symptoms": "cramps",
+                "mood": "inis",
+                "notes": "nakaka wtf yung sakit"
+            }
+        ],
+        "avg": 28
+    },
+    "baby": {
+        "username": "baby",
+        "cycles": [
+            "2026-04-06"
+        ],
+        "symptoms": [
+            {
+                "date": "2026-04-06",
+                "symptoms": "cramps, tired",
+                "mood": "kakapikon",
+                "notes": "nakaka what the fuck ang sakit"
+            }
+        ],
+        "avg": 28
+    },
+    "yas": {
+        "username": "yas",
+        "cycles": [],
+        "symptoms": [],
+        "avg": 28
+    },
+    "aifs": {
+        "username": "aifs",
+        "cycles": [
+            "2026-05-06"
+        ],
+        "symptoms": [
+            {
+                "date": "2026-05-06",
+                "symptoms": "cramps",
+                "mood": "sad",
+                "notes": ""
+            }
+        ],
+        "avg": 28
+    },
+    "Sharmila": {
+        "username": "Sharmila",
+        "cycles": [
+            "2026-04-08"
+        ],
+        "symptoms": [
+            {
+                "date": "2026-04-08",
+                "symptoms": "dysmenorrhea",
+                "mood": "stressed",
+                "notes": ""
+            }
+        ],
+        "avg": 28
+    }
+}
